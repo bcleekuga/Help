@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Search Word Tab Closer",
+  "version": "1.0",
+  "description": "Closes tabs when specific words appear in the URL or search bar.",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
